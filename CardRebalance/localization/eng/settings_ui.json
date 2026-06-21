@@ -1,0 +1,25 @@
+{
+    "SWAPTHENUMBERS-IRONCLAD_CARDS_SECTION.title": "Ironclad cards",
+    "SWAPTHENUMBERS-SWORD_BOOMERANG_ENABLED.title": "Sword Boomerang - Enable changes",
+    "SWAPTHENUMBERS-SWORD_BOOMERANG_REMOVE.title": "Sword Boomerang - Remove from card pool",
+    "SWAPTHENUMBERS-SWORD_BOOMERANG_DAMAGE.title": "Sword Boomerang - Damage",
+    "SWAPTHENUMBERS-SWORD_BOOMERANG_REPEATS.title": "Sword Boomerang - Hits",
+    "SWAPTHENUMBERS-SWORD_BOOMERANG_REPEATS_UPGRADE.title": "Sword Boomerang - Hits upgrade",
+
+    "SWAPTHENUMBERS-NECROBINDER_CARDS_SECTION.title": "Necrobinder cards",
+    "SWAPTHENUMBERS-SOUL_STORM_ENABLED.title": "Soul Storm - Enable changes",
+    "SWAPTHENUMBERS-SOUL_STORM_DAMAGE.title": "Soul Storm - Damage",
+    "SWAPTHENUMBERS-SOUL_STORM_DAMAGE_SOUL.title": "Soul Storm - Per-soul damage",
+    "SWAPTHENUMBERS-SOUL_STORM_DAMAGE_SOUL_UPGRADE.title": "Soul Storm - Per-soul damage upgrade",
+
+    "SWAPTHENUMBERS-DEFECT_CARDS_SECTION.title": "Defect cards",
+    "SWAPTHENUMBERS-HYPERBEAM_ENABLED.title": "Hyperbeam - Enable changes",
+    "SWAPTHENUMBERS-HYPERBEAM_VOIDS.title": "Hyperbeam - Add Voids instead of reducing focus",
+    "SWAPTHENUMBERS-HYPERBEAM_VOIDS_AMOUNT.title": "Hyperbeam - Void cards or focus loss amount",
+
+    "SWAPTHENUMBERS-ANCIENT_CARDS_SECTION.title": "Ancient cards",
+    "SWAPTHENUMBERS-BRIGHTEST_FLAME_ENABLED.title": "Brightest Flame - Enable changes",
+    "SWAPTHENUMBERS-BRIGHTEST_FLAME_MAX_HP.title": "Brightest Flame - Max HP loss",
+    "SWAPTHENUMBERS-GRIMOIRE_ENABLED.title": "Forbidden Grimoire - Enable changes",
+    "SWAPTHENUMBERS-GRIMOIRE_ENERGY.title": "Forbidden Griomoire - Base energy cost"
+}

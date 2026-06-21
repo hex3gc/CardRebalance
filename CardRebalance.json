@@ -1,0 +1,17 @@
+{
+  "id": "CardRebalance",
+  "name": "CardRebalance",
+  "author": "hex3",
+  "description": "Various configurable card rebalances and reworks.",
+  "version": "1.0.0",
+  "has_pck": true,
+  "has_dll": true,
+  "min_game_version": "0.107.0",
+  "dependencies": [
+    {
+      "id": "BaseLib",
+      "min_version": "v3.1.8"
+    }
+  ],
+  "affects_gameplay": true
+}
