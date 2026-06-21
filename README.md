@@ -1,5 +1,5 @@
 # CardRebalance
-<p align="center">Changes outlier cards and reworks them to a more 'balanced' state.</p>
+<p align="center">Various configurable card rebalances and reworks.</p>
 <p align="center">Fully configurable (Settings > Mod Configuration)</p>
 
 <hr>
